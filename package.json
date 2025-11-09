@@ -1,0 +1,19 @@
+{
+  "name": "taixiu-md5-server",
+  "version": "1.0.0",
+  "description": "API server Tài Xỉu MD5 auto update + pattern prediction",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "author": "anhbantool",
+  "license": "MIT"
+}
